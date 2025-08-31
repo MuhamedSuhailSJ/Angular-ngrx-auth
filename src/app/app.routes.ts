@@ -1,5 +1,10 @@
 import { Routes } from '@angular/router';
 import { Home } from './home/home';
+import { AUTH_ROUTE } from './auth/auth.routes';
+import { authReducer } from './auth/state/auth.reducer';
+import { provideState } from '@ngrx/store';
+import { provideEffects } from '@ngrx/effects';
+import { AuthEffect } from './auth/state/auth.effects';
 
 export const routes: Routes = [
   { path: '', component: Home },
@@ -14,5 +19,6 @@ export const routes: Routes = [
   {
     path: 'auth',
     loadChildren: () => import('./auth/auth.routes').then((m) => m.AUTH_ROUTE),
+    providers: [provideState({ name: 'auth', reducer: authReducer }), provideEffects([AuthEffect])],
   },
 ];

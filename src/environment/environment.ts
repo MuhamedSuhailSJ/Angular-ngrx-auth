@@ -1,6 +1,6 @@
 export const environment = {
   production: false,
-  firebaseConfig: {
+  firebase: {
     apiKey: 'AIzaSyCcOFjHoHjgAKDjH2dBoIoCZ2QXa-GaI-Y',
     authDomain: 'angular-testing-5f274.firebaseapp.com',
     projectId: 'angular-testing-5f274',
