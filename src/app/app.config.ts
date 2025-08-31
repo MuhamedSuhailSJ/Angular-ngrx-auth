@@ -9,10 +9,9 @@ import {provideEffects} from '@ngrx/effects'
 import { routes } from './app.routes';
 import { provideStore } from '@ngrx/store';
 import { provideStoreDevtools } from '@ngrx/store-devtools';
-import { appReducer } from './store/app.state';
 import { ReactiveFormsModule } from '@angular/forms';
-import { HttpClient, HttpClientModule } from '@angular/common/http';
-import { environment } from '../environments/environment.development';
+import { HttpClient } from '@angular/common/http';
+import { AngularFireModule} form '@angular/fire/compat'
 
 export const appConfig: ApplicationConfig = {
   providers: [
