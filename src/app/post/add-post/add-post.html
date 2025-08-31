@@ -1,0 +1,24 @@
+<div>
+    <form [formGroup]="postForm" (ngSubmit)="onAddPost()">
+        <div>
+            <label>Title</label>
+            <input type="text" formControlName="title"/>
+            @if (postForm.get('title')?.touched && !postForm.get('title')!.valid) {
+            <div>
+                @if (postForm.get('title')?.errors) {
+                    <div>
+                        Title Req
+                    </div>
+                }
+            </div>}
+        </div>
+        <div>
+            <label>Description</label>
+            <textarea formControlName="description"></textarea>
+        </div>
+        <div>
+            <button type="submit" [disabled]="!postForm.valid">Submit </button>
+        </div>
+        
+    </form>
+</div>
